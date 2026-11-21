@@ -2,6 +2,8 @@
 
 # Lamport One-Time Signatures (OTS)
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/lamport&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/lamport&ref=main&action=edit)
+
 Post-quantum secure one-time signatures using only hash functions.
 
 > **Naming (LP-134):** MPC ceremonies for cross-chain custody live on

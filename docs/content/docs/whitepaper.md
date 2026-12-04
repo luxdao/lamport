@@ -306,4 +306,4 @@ See: [SafeThresholdLamportModule.sol](../../../standard/contracts/safe/SafeThres
 
 ## Appendix B: Go Reference Implementation
 
-See: [github.com/luxfi/lamport](https://github.com/luxfi/lamport)
+See: [lux.network/lamport](https://github.com/luxdao/lamport)

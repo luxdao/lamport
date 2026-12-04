@@ -1,12 +1,12 @@
 /**
- * @luxfi/lamport - Lamport One-Time Signatures SDK
+ * @luxdao/lamport - Lamport One-Time Signatures SDK
  *
  * Post-quantum secure signatures using only keccak256.
  * Each key can only sign ONE message (one-time property).
  *
  * @example
  * ```ts
- * import { generateKeyPair, sign, verify, LamportSafe } from '@luxfi/lamport'
+ * import { generateKeyPair, sign, verify, LamportSafe } from '@luxdao/lamport'
  *
  * // Generate a key pair
  * const { privateKey, publicKey, pkh } = generateKeyPair()

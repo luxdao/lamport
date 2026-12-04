@@ -3,7 +3,7 @@ package threshold
 import (
 	"errors"
 
-	"github.com/luxfi/lamport/primitives"
+	"lux.network/lamport/primitives"
 )
 
 // Aggregate combines partial signatures into a complete Lamport signature.

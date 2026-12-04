@@ -1,6 +1,6 @@
 # Upstream Template
 
-This docs site is based on `@luxfi/docs-template`.
+This docs site is based on `@luxdao/docs-template`.
 
 ## Pulling Upstream Changes
 
@@ -9,7 +9,7 @@ To pull layout/style improvements from the template:
 ```bash
 # Add upstream remote (one-time)
 cd ~/work/lux/docs-template
-git remote add origin git@github.com:luxfi/docs-template.git 2>/dev/null || true
+git remote add origin git@github.com:luxdao/docs-template.git 2>/dev/null || true
 
 # In lamport repo, pull specific files from template
 cd ~/work/lux/lamport

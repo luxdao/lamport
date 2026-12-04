@@ -1,4 +1,4 @@
-module github.com/luxfi/lamport
+module lux.network/lamport
 
 go 1.27.1
 

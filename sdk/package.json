@@ -1,5 +1,5 @@
 {
-  "name": "@luxfi/lamport",
+  "name": "@luxdao/lamport",
   "version": "1.0.2",
   "description": "Lamport One-Time Signatures for Lux Network - Post-quantum secure signatures using only keccak256",
   "main": "dist/index.js",
@@ -49,11 +49,11 @@
   "license": "BSD-3-Clause",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/luxfi/lamport.git"
+    "url": "git+https://github.com/luxdao/lamport.git"
   },
-  "homepage": "https://github.com/luxfi/lamport#readme",
+  "homepage": "https://github.com/luxdao/lamport#readme",
   "bugs": {
-    "url": "https://github.com/luxfi/lamport/issues"
+    "url": "https://github.com/luxdao/lamport/issues"
   },
   "dependencies": {
     "viem": "^2.21.0"

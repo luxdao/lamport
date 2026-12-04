@@ -20,7 +20,7 @@ import (
 	"encoding/binary"
 	"errors"
 
-	"github.com/luxfi/lamport/primitives"
+	"lux.network/lamport/primitives"
 )
 
 const (

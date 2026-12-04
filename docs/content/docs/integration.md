@@ -10,19 +10,19 @@ description: How to integrate Lamport OTS into your Solidity contracts and Go ap
 ### Foundry (Recommended)
 
 ```bash
-forge install luxfi/lamport
+forge install lux.network/lamport
 ```
 
 Add to `remappings.txt`:
 ```
-@luxfi/lamport/=lib/lamport/contracts/
+@luxdao/lamport/=lib/lamport/contracts/
 ```
 
 ### Manual Installation
 
 Clone the repository:
 ```bash
-git clone https://github.com/luxfi/lamport.git lib/lamport
+git clone https://github.com/luxdao/lamport.git lib/lamport
 cd lib/lamport/contracts && forge install
 ```
 
@@ -31,7 +31,7 @@ cd lib/lamport/contracts && forge install
 ### Import the Library
 
 ```solidity
-import {LamportLib} from "@luxfi/lamport/LamportLib.sol";
+import {LamportLib} from "@luxdao/lamport/LamportLib.sol";
 ```
 
 ### Verify a Signature
@@ -51,7 +51,7 @@ contract MyContract {
 ### Using the Optimized Verifier
 
 ```solidity
-import {LamportOptimized} from "@luxfi/lamport/LamportOptimized.sol";
+import {LamportOptimized} from "@luxdao/lamport/LamportOptimized.sol";
 
 contract MyContract {
     LamportOptimized public verifier;
@@ -129,7 +129,7 @@ package main
 
 import (
     "crypto/rand"
-    "github.com/luxfi/lamport/primitives"
+    "lux.network/lamport/primitives"
 )
 
 func main() {
@@ -184,7 +184,7 @@ func SerializePublicKey(pub primitives.PublicKey) []byte {
 
 ```solidity
 import {Safe} from "@safe-global/safe-smart-account/Safe.sol";
-import {LamportLib} from "@luxfi/lamport/LamportLib.sol";
+import {LamportLib} from "@luxdao/lamport/LamportLib.sol";
 
 contract LamportSafeModule {
     Safe public safe;
@@ -232,7 +232,7 @@ contract LamportSafeModule {
 
 ```solidity
 import "forge-std/Test.sol";
-import {LamportLib} from "@luxfi/lamport/LamportLib.sol";
+import {LamportLib} from "@luxdao/lamport/LamportLib.sol";
 
 contract MyTest is Test {
     bytes32[2][256] privKey;

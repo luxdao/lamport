@@ -1,6 +1,6 @@
 'use client'
 
-import { getMenuBarSVG } from '@luxfi/logo'
+import { getMenuBarSVG } from '@luxdao/logo'
 
 interface LogoProps {
   size?: number

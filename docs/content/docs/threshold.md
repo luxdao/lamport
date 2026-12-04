@@ -195,7 +195,7 @@ threshold/
 ### Share Generation
 
 ```go
-import "github.com/luxfi/lamport/threshold"
+import "lux.network/lamport/threshold"
 
 // Each party generates their own random shares
 // No coordination needed - fully independent

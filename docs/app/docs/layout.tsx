@@ -39,7 +39,7 @@ const DOCS_CONFIG = {
   name: 'Lamport OTS',
   
   // GitHub repository URL
-  github: 'https://github.com/luxfi/lamport',
+  github: 'https://github.com/luxdao/lamport',
   
   // Social links
   socials: {
@@ -53,7 +53,7 @@ const DOCS_CONFIG = {
   footerLinks: [
     {
       text: 'View on GitHub',
-      url: 'https://github.com/luxfi/lamport',
+      url: 'https://github.com/luxdao/lamport',
       icon: 'github',
     },
     {

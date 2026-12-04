@@ -17,8 +17,8 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/luxfi/lamport/primitives"
-	"github.com/luxfi/lamport/threshold"
+	"lux.network/lamport/primitives"
+	"lux.network/lamport/threshold"
 )
 
 func main() {
@@ -70,7 +70,7 @@ Examples:
   lamport threshold 3 5
   lamport benchmark
 
-For production use, see the Go library at github.com/luxfi/lamport`)
+For production use, see the Go library at lux.network/lamport`)
 }
 
 func cmdKeygen() {

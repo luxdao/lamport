@@ -1,5 +1,5 @@
 {
-  "name": "@luxfi/lamport-docs",
+  "name": "@luxdao/lamport-docs",
   "version": "1.0.0",
   "private": true,
   "description": "Lux Network documentation template - fork for any docs site",
@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@hanzo/font": "^1.9.3",
-    "@luxfi/logo": "^1.0.0",
+    "@luxdao/logo": "^1.0.0",
     "fumadocs-core": "^15.3.4",
     "fumadocs-ui": "^15.3.4",
     "gray-matter": "^4.0.3",

@@ -67,7 +67,7 @@ make bench     # Run benchmarks
 
 ### Go Library
 ```go
-import "github.com/luxfi/lamport/primitives"
+import "lux.network/lamport/primitives"
 
 // Generate key pair
 kp, _ := primitives.GenerateKeyPair()

@@ -25,13 +25,13 @@ These contracts provide quantum-resistant signature verification using only `kec
 ### Foundry
 
 ```bash
-forge install luxfi/lamport
+forge install lux.network/lamport
 ```
 
 ### Hardhat/npm
 
 ```bash
-npm install @luxfi/lamport-contracts
+npm install @luxdao/lamport-contracts
 ```
 
 ## Usage
@@ -39,7 +39,7 @@ npm install @luxfi/lamport-contracts
 ### Direct Verification
 
 ```solidity
-import {LamportLib} from "@luxfi/lamport/LamportLib.sol";
+import {LamportLib} from "@luxdao/lamport/LamportLib.sol";
 
 contract MyContract {
     function verifySignature(
@@ -57,7 +57,7 @@ contract MyContract {
 Store only the 32-byte PKH on-chain, verify against full public key:
 
 ```solidity
-import {LamportLib} from "@luxfi/lamport/LamportLib.sol";
+import {LamportLib} from "@luxdao/lamport/LamportLib.sol";
 
 contract MyContract {
     bytes32 public pkh;
@@ -171,8 +171,8 @@ forge test --gas-report
 
 ## Related
 
-- **Go Implementation**: `github.com/luxfi/lamport`
-- **Corona (Lattice)**: `github.com/luxfi/corona`
+- **Go Implementation**: `lux.network/lamport`
+- **Corona (Lattice)**: `lux.network/corona`
 - **LP-4105**: Lamport OTS for Lux Safe
 
 ## License

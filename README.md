@@ -2,7 +2,7 @@
 
 # Lamport One-Time Signatures (OTS)
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/lamport&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/lamport&ref=main&action=edit)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/lamport&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/lamport&ref=main&action=edit)
 
 Post-quantum secure one-time signatures using only hash functions.
 
@@ -46,24 +46,24 @@ On-chain sees ONE standard Lamport signature - works on ANY EVM chain!
 
 ### Go
 ```bash
-go get github.com/luxfi/lamport
+go get lux.network/lamport
 ```
 
 ### Solidity (Foundry)
 ```bash
-forge install luxfi/lamport
+forge install lux.network/lamport
 ```
 
 ### Solidity (npm)
 ```bash
-npm install @luxfi/lamport-contracts
+npm install @luxdao/lamport-contracts
 ```
 
 ## Quick Start
 
 ### Generate Key Pair
 ```go
-import "github.com/luxfi/lamport"
+import "lux.network/lamport"
 
 // Generate a one-time key pair
 kp, err := lamport.GenerateKeyPair()
@@ -102,7 +102,7 @@ chain.Advance()
 For M-Chain integration where threshold property is enforced off-chain:
 
 ```go
-import "github.com/luxfi/lamport/threshold"
+import "lux.network/lamport/threshold"
 
 // Configure threshold parameters
 config := &threshold.Config{
@@ -134,7 +134,7 @@ The `contracts/` directory contains production-ready Solidity implementations:
 
 ### LamportLib - Core Library
 ```solidity
-import {LamportLib} from "@luxfi/lamport/LamportLib.sol";
+import {LamportLib} from "@luxdao/lamport/LamportLib.sol";
 
 // Verify signature
 bool valid = LamportLib.verify_u256(message, sig, pub);
@@ -150,7 +150,7 @@ uint256 m = LamportLib.computeThresholdMessage(
 
 ### LamportModule - Safe Integration
 ```solidity
-import {LamportModule} from "@luxfi/lamport/LamportModule.sol";
+import {LamportModule} from "@luxdao/lamport/LamportModule.sol";
 
 // Deploy and initialize
 LamportModule module = new LamportModule(safeAddress);
@@ -176,7 +176,7 @@ module.execWithLamport(to, value, data, operation, sig, pub, nextPKH);
 Three assembly-optimized verification functions for different use cases:
 
 ```solidity
-import {LamportOptimized} from "@luxfi/lamport/LamportOptimized.sol";
+import {LamportOptimized} from "@luxdao/lamport/LamportOptimized.sol";
 
 LamportOptimized verifier = new LamportOptimized();
 

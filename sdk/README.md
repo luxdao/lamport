@@ -1,8 +1,8 @@
-# @luxfi/lamport
+# @luxdao/lamport
 
 Quantum-resistant Lamport One-Time Signatures for EVM smart contracts.
 
-[![npm version](https://badge.fury.io/js/@luxfi%2Flamport.svg)](https://www.npmjs.com/package/@luxfi/lamport)
+[![npm version](https://badge.fury.io/js/@luxfi%2Flamport.svg)](https://www.npmjs.com/package/@luxdao/lamport)
 [![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
 
 ## Features
@@ -18,13 +18,13 @@ Quantum-resistant Lamport One-Time Signatures for EVM smart contracts.
 
 ```bash
 # npm
-npm install @luxfi/lamport viem
+npm install @luxdao/lamport viem
 
 # pnpm
-pnpm add @luxfi/lamport viem
+pnpm add @luxdao/lamport viem
 
 # yarn
-yarn add @luxfi/lamport viem
+yarn add @luxdao/lamport viem
 ```
 
 ## Quick Start
@@ -32,7 +32,7 @@ yarn add @luxfi/lamport viem
 ### Key Generation
 
 ```typescript
-import { generateKeyPair, generateKeyChain } from '@luxfi/lamport'
+import { generateKeyPair, generateKeyChain } from '@luxdao/lamport'
 
 // Generate a single key pair
 const keyPair = generateKeyPair()
@@ -45,7 +45,7 @@ const keyChain = generateKeyChain(100)
 ### Signing
 
 ```typescript
-import { sign, signWithRotation, keccak256, toBytes } from '@luxfi/lamport'
+import { sign, signWithRotation, keccak256, toBytes } from '@luxdao/lamport'
 
 // Sign a message
 const message = keccak256(toBytes('Hello, Quantum World!'))
@@ -62,7 +62,7 @@ const { signature, nextPKH } = signWithRotation(
 ### Verification
 
 ```typescript
-import { verify, computePKH } from '@luxfi/lamport'
+import { verify, computePKH } from '@luxdao/lamport'
 
 // Off-chain verification
 const valid = verify(message, signature, publicKey)
@@ -74,7 +74,7 @@ const pkh = computePKH(publicKey)
 ### Safe Integration
 
 ```typescript
-import { prepareSafeTransaction } from '@luxfi/lamport'
+import { prepareSafeTransaction } from '@luxdao/lamport'
 
 const txData = prepareSafeTransaction(
   { to, value, data, operation },
@@ -96,7 +96,7 @@ import {
   createSigningSession,
   signPartial,
   combineSignatures,
-} from '@luxfi/lamport'
+} from '@luxdao/lamport'
 
 // Distributed key generation
 const shares = generateKeyShares({
@@ -123,10 +123,10 @@ if (session.complete) {
 Import contracts directly:
 
 ```solidity
-import "@luxfi/lamport/contracts/Lamport.sol";
-import "@luxfi/lamport/contracts/LamportSafe.sol";
-import "@luxfi/lamport/contracts/LamportThreshold.sol";
-import "@luxfi/lamport/contracts/LamportOptimized.sol";
+import "@luxdao/lamport/contracts/Lamport.sol";
+import "@luxdao/lamport/contracts/LamportSafe.sol";
+import "@luxdao/lamport/contracts/LamportThreshold.sol";
+import "@luxdao/lamport/contracts/LamportOptimized.sol";
 ```
 
 ### Contract ABIs
@@ -137,7 +137,7 @@ import {
   LamportSafeAbi,
   LamportThresholdAbi,
   LamportOptimizedAbi,
-} from '@luxfi/lamport'
+} from '@luxdao/lamport'
 ```
 
 ## Gas Costs
@@ -162,7 +162,7 @@ import {
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│                    @luxfi/lamport                        │
+│                    @luxdao/lamport                        │
 ├─────────────────────────────────────────────────────────┤
 │  TypeScript SDK                                          │
 │  ├── generateKeyPair() / generateKeyChain()             │
@@ -182,7 +182,7 @@ import {
 
 - [Lamport (1979)](https://www.microsoft.com/en-us/research/publication/constructing-digital-signatures-one-way-function/) - Original Lamport OTS paper
 - [NIST PQC](https://csrc.nist.gov/projects/post-quantum-cryptography) - FIPS 203-205
-- [LP-4105](https://github.com/luxfi/lps) - Lux Proposal for Lamport signatures
+- [LP-4105](https://github.com/luxdao/lps) - Lux Proposal for Lamport signatures
 
 ## License
 

@@ -44,7 +44,7 @@
 \maketitle
 
 \begin{abstract}
-We present \texttt{@luxfi/lamport}, a comprehensive implementation of Lamport one-time signatures (OTS) for Ethereum Virtual Machine (EVM) smart contracts. Our implementation provides quantum-resistant authentication using only the keccak256 hash function, making it suitable for high-security applications including custody solutions, threshold signing, and Gnosis Safe integration. We introduce four production-ready contracts: a pure Solidity library, an assembly-optimized verifier achieving 164,000 gas per verification, a threshold signing module for T-of-N MPC integration, and a Safe module adaptor. Our constant-time verification variant provides side-channel resistance with only 9\% overhead. The implementation includes a complete TypeScript SDK with key generation, signing primitives, and threshold coordination. All code is formally tested with 41 passing tests and available under BSD-3-Clause license at \texttt{github.com/luxfi/lamport}.
+We present \texttt{@luxdao/lamport}, a comprehensive implementation of Lamport one-time signatures (OTS) for Ethereum Virtual Machine (EVM) smart contracts. Our implementation provides quantum-resistant authentication using only the keccak256 hash function, making it suitable for high-security applications including custody solutions, threshold signing, and Gnosis Safe integration. We introduce four production-ready contracts: a pure Solidity library, an assembly-optimized verifier achieving 164,000 gas per verification, a threshold signing module for T-of-N MPC integration, and a Safe module adaptor. Our constant-time verification variant provides side-channel resistance with only 9\% overhead. The implementation includes a complete TypeScript SDK with key generation, signing primitives, and threshold coordination. All code is formally tested with 41 passing tests and available under BSD-3-Clause license at \texttt{lux.network/lamport}.
 \end{abstract}
 
 \tableofcontents
@@ -101,7 +101,7 @@ This paper makes the following contributions:
     \item \textbf{Security analysis}: Formal proofs and comprehensive test coverage (41 tests)
 \end{enumerate}
 
-All code is available at \texttt{github.com/luxfi/lamport} under BSD-3-Clause license, with npm package \texttt{@luxfi/lamport}.
+All code is available at \texttt{lux.network/lamport} under BSD-3-Clause license, with npm package \texttt{@luxdao/lamport}.
 
 \section{Background}
 
@@ -463,7 +463,7 @@ import {
     createSigningSession,
     signPartial,
     combineSignatures
-} from '@luxfi/lamport'
+} from '@luxdao/lamport'
 
 // Distributed Key Generation
 const shares = generateKeyShares({
@@ -596,7 +596,7 @@ Gas overhead is only 5.6\% compared to the unrolled variant.
 
 \section{TypeScript SDK}
 
-The \texttt{@luxfi/lamport} npm package provides:
+The \texttt{@luxdao/lamport} npm package provides:
 
 \begin{lstlisting}[language=TypeScript]
 // Key Generation
@@ -693,7 +693,7 @@ Future work includes:
     \item Hardware wallet support (Ledger, Trezor)
 \end{itemize}
 
-All code is available at \texttt{github.com/luxfi/lamport} with npm package \texttt{@luxfi/lamport}.
+All code is available at \texttt{lux.network/lamport} with npm package \texttt{@luxdao/lamport}.
 
 \section*{Acknowledgments}
 

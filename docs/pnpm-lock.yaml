@@ -11,7 +11,7 @@ importers:
       '@hanzo/font':
         specifier: ^1.9.3
         version: 1.9.3(next@15.5.9(react-dom@19.2.3(react@19.2.3))(react@19.2.3))
-      '@luxfi/logo':
+      '@luxdao/logo':
         specifier: ^1.0.0
         version: 1.0.0(react@19.2.3)
       fumadocs-core:
@@ -252,7 +252,7 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@luxfi/logo@1.0.0':
+  '@luxdao/logo@1.0.0':
     resolution: {integrity: sha512-D7O9Jjmd59o9uJyWC32zAttZYmnqyXqZUXtHo0c6BxoAL9xdnmi8zA1bWkq6cSsLRDh6MaVXSlNrL4CfA5TK+Q==}
     peerDependencies:
       react: '>=16.8.0'
@@ -1885,7 +1885,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.5
 
-  '@luxfi/logo@1.0.0(react@19.2.3)':
+  '@luxdao/logo@1.0.0(react@19.2.3)':
     dependencies:
       sharp: 0.34.5
     optionalDependencies:

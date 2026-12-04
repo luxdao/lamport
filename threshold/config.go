@@ -23,7 +23,7 @@ import (
 	"errors"
 	"io"
 
-	"github.com/luxfi/lamport/primitives"
+	"lux.network/lamport/primitives"
 )
 
 // Config holds configuration for threshold MPC Lamport signing.

@@ -1,7 +1,7 @@
 package threshold
 
 import (
-	"github.com/luxfi/lamport/primitives"
+	"lux.network/lamport/primitives"
 )
 
 // CreatePartialSignature creates this party's partial signature.
